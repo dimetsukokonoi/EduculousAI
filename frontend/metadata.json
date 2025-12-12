@@ -1,0 +1,8 @@
+{
+  "name": "Educulous AI",
+  "description": "An immersive 3D coffee shop themed educational platform featuring smart transcripts, flashcards, and AI tutoring.",
+  "requestFramePermissions": [
+      "camera",
+      "microphone"
+  ]
+}
